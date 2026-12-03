@@ -413,3 +413,4 @@
 {"name":"crates-staging-test-tb","vers":"0.69.349+test","deps":[],"cksum":"a53256eb2f01f883332f50259513aaa07e5d7bd1e23158367898262410e46e7f","features":{},"yanked":false,"pubtime":"2026-11-24T09:49:05Z"}
 {"name":"crates-staging-test-tb","vers":"0.69.350+test","deps":[],"cksum":"6afb9861ddc746b8f392b5758efb927951383fca93802f4f18fe1c9444d33971","features":{},"yanked":false,"pubtime":"2026-12-01T10:53:22Z"}
 {"name":"crates-staging-test-tb","vers":"0.69.351+test","deps":[],"cksum":"ce0404a48544027370a0d247e17741017e535cb1c6f50e3591b932a78fdcdea9","features":{},"yanked":false,"pubtime":"2026-12-03T12:45:45Z"}
+{"name":"crates-staging-test-tb","vers":"0.69.352+test","deps":[],"cksum":"8df04958c1c82e9df4bd4632839944632f658c56f5cb4a89c46b04a71853e9d5","features":{},"yanked":false,"pubtime":"2026-12-03T13:14:32Z"}
