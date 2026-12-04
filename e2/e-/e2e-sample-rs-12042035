@@ -1,1 +1,1 @@
-{"name":"e2e-sample-rs-12042035","vers":"0.1.0","deps":[],"cksum":"1c64c70d098a073fd03b91bbd2b01fdde4d3173e8b01c960ffe6c5d281554044","features":{},"yanked":false,"rust_version":"1.85","pubtime":"2026-12-04T20:46:22Z"}
+{"name":"e2e-sample-rs-12042035","vers":"0.1.0","deps":[],"cksum":"1c64c70d098a073fd03b91bbd2b01fdde4d3173e8b01c960ffe6c5d281554044","features":{},"yanked":true,"rust_version":"1.85","pubtime":"2026-12-04T20:46:22Z"}
