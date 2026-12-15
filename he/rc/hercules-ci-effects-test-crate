@@ -98,3 +98,4 @@
 {"name":"hercules-ci-effects-test-crate","vers":"0.1.1792325882","deps":[],"cksum":"c5a13e0c47f134c261bc34faeb4f5c997839ad86fcb43dd17b866fb77f059303","features":{},"yanked":false,"pubtime":"2026-10-18T12:18:03Z"}
 {"name":"hercules-ci-effects-test-crate","vers":"0.1.1794718721","deps":[],"cksum":"36320e81f3affe16c5b4110dc43ab58ea42a223dd5af521c0ab0e4c9bf47fd86","features":{},"yanked":false,"pubtime":"2026-11-15T04:58:44Z"}
 {"name":"hercules-ci-effects-test-crate","vers":"0.1.1794718860","deps":[],"cksum":"a694c72c34493ec20de870fe4501d05cd54719b3f938db8fd0db82004042f530","features":{},"yanked":false,"pubtime":"2026-11-15T05:01:02Z"}
+{"name":"hercules-ci-effects-test-crate","vers":"0.1.1797310759","deps":[],"cksum":"60edbca44e439ab61d1589e1f89620d0862b0db2f5bf7c6b64f020060b4d72a5","features":{},"yanked":false,"pubtime":"2026-12-15T04:59:21Z"}
